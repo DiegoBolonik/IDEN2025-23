@@ -1,4 +1,4 @@
-# IDEN2025-23
+# IDEB2025-23
 O Ideb dos anos finais subiu em 205 dos 256 municípios de Santa Catarina com dados comparáveis entre 2023 e 2025 (rede pública). Mas o que explica essa alta?
 
 Separei a variação em duas partes, aprovação e nota no Saeb:
